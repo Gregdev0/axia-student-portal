@@ -165,3 +165,37 @@ button:hover {
     margin: 0 20px 20px;
     border-radius: 6px;
 }
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    background: #2c3e50;
+    color: #ffffff;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.nav-links li a:hover {
+    background: #34495e;
+}
